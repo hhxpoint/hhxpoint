@@ -7,8 +7,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hhxpoint/hhxpoint/main/assets/now-dark.svg?v=6b09a4">
-    <img src="https://raw.githubusercontent.com/hhxpoint/hhxpoint/main/assets/now-light.svg?v=d5fd57" width="100%" alt="现在在做：代码绘制的手绘世界 · 一路向晚 / 鹈鹕再上路 / 小王子星旅 / 每日自动更新的 AI 情报雷达 · 论文 / 顶会 / 具身智能 / 趋势 / 本地优先的桌面工具 · Gather / Pixelsound / TermScope / 把课程项目做成可复现的开源作品">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hhxpoint/hhxpoint/main/assets/now-dark.svg?v=05c3cc">
+    <img src="https://raw.githubusercontent.com/hhxpoint/hhxpoint/main/assets/now-light.svg?v=ad5e92" width="100%" alt="现在在做：代码绘制的手绘世界 · 一路向晚 / 鹈鹕再上路 / 小王子星旅 / 每日自动更新的 AI 情报雷达 · 论文 / 顶会 / 具身智能 / 趋势 / 本地优先的桌面工具 · Gather / Pixelsound / TermScope / 把课程项目做成可复现的开源作品">
   </picture>
 </p>
 

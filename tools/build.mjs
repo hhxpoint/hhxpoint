@@ -259,8 +259,8 @@ function now(th) {
     const t0 = (i * step) / cycle;
     const reveal = t0 + 0.9 / cycle;
     const fadeIn = t0 + 0.25 / cycle;
-    const out = t0 + 3.0 / cycle;
-    const outEnd = t0 + 3.4 / cycle;
+    const out = t0 + 3.1 / cycle;
+    const outEnd = t0 + 3.55 / cycle;
     const T = tx + w + 8;
     const moveKt = i === 0 ? `0;${n4(reveal)};1` : `0;${n4(t0)};${n4(reveal)};1`;
     const moveVals = i === 0 ? `0 0;${n(T)} 0;${n(T)} 0` : `0 0;0 0;${n(T)} 0;${n(T)} 0`;
