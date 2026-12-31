@@ -22,7 +22,7 @@ jobs:
       - name: Draw the observation plate
         run: node tools/codex/metrics.mjs
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.METRICS_PAT || secrets.GITHUB_TOKEN }}
       - name: Publish to the output branch
         run: |
           mkdir -p /tmp/obs

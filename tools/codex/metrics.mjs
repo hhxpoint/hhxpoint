@@ -12,6 +12,8 @@ const ROOT = join(HERE, '..', '..');
 const USER = process.env.METRICS_USER || 'hhxpoint';
 
 function token() {
+  // A PAT sees private contributions; the default Actions token only sees public ones.
+  if (process.env.METRICS_PAT) return process.env.METRICS_PAT;
   if (process.env.GITHUB_TOKEN) return process.env.GITHUB_TOKEN;
   if (process.env.GH_TOKEN) return process.env.GH_TOKEN;
   try {
@@ -168,7 +170,8 @@ export function metricsPlate(m, { w = 846, mobile = false } = {}) {
   doc.raw(`<rect x="${f(gx + (weeks - 1) * cell - 1)}" y="${f(gridY + lastIdx * cell - 1)}" width="${f(cell + 2)}" height="${f(cell + 2)}" fill="none" stroke="${RED}" stroke-width="1"><animate attributeName="opacity" values="1;.25;1" dur="2.4s" repeatCount="indefinite"/></rect>`);
   doc.raw(`<g><animateTransform attributeName="transform" type="translate" from="0 0" to="${f(gridW)} 0" dur="11s" repeatCount="indefinite"/><path d="${sline(gx, gridY - 4, gx, gridY + 7 * cell + 2, 731, 0.2, 2)}" stroke="${RED}" stroke-width="0.7" opacity="0.75" fill="none"/></g>`);
 
-  doc.text(`obs. ${m.observed} · 每日自动更新`, w - (mobile ? 24 : 40), h - (mobile ? 24 : 28), { font: 'mono', size: mobile ? 8 : 9, fill: SEPIA, tracking: 0.12, anchor: 'end' });
+  const scope = process.env.METRICS_PAT ? '' : ' · 公开活动';
+  doc.text(`obs. ${m.observed} · 每日自动更新${scope}`, w - (mobile ? 24 : 40), h - (mobile ? 24 : 28), { font: 'mono', size: mobile ? 8 : 9, fill: SEPIA, tracking: 0.12, anchor: 'end' });
   if (mobile) doc.text('日拱一卒', 24, h - 58, { font: 'brush', size: 18, fill: RED, rotate: -3 });
   else seal(doc, 40, h - 62, 26, '卷积', 741);
 
