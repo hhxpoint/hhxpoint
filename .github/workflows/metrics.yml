@@ -1,0 +1,37 @@
+name: metrics
+
+on:
+  schedule:
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['tools/codex/**']
+
+permissions:
+  contents: write
+
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Draw the observation plate
+        run: node tools/codex/metrics.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Publish to the output branch
+        run: |
+          mkdir -p /tmp/obs
+          cp assets/metrics.svg assets/metrics-m.svg /tmp/obs/
+          git config user.name hhxpoint
+          git config user.email hhxpoint@users.noreply.github.com
+          git checkout --orphan output
+          git rm -rf . > /dev/null 2>&1 || true
+          cp /tmp/obs/*.svg .
+          git add metrics.svg metrics-m.svg
+          git commit -m "obs. $(date -u +%F)"
+          git push --force origin output

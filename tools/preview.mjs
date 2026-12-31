@@ -7,6 +7,7 @@ import { launch, sleep } from './lib/cdp.mjs';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, '.preview');
 const RAW_PREFIX = 'https://raw.githubusercontent.com/hhxpoint/hhxpoint/main/assets/';
+const OUT_PREFIX = 'https://raw.githubusercontent.com/hhxpoint/hhxpoint/output/';
 
 const CSS = `
 :root {
@@ -57,7 +58,7 @@ function renderMarkdown(md) {
 const md = readFileSync(join(ROOT, 'README.md'), 'utf8');
 mkdirSync(OUT, { recursive: true });
 let html = renderMarkdown(md);
-html = html.replaceAll(RAW_PREFIX, pathToFileURL(join(ROOT, 'assets')).href + '/');
+html = html.replaceAll(RAW_PREFIX, pathToFileURL(join(ROOT, 'assets')).href + '/').replaceAll(OUT_PREFIX, pathToFileURL(join(ROOT, 'assets')).href + '/');
 
 const b = await launch({ port: 9433, width: 960, height: 1400, scale: 1 });
 try {
