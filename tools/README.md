@@ -13,5 +13,5 @@ node tools/verify-live.mjs       # 打开线上主页，检查图片/变体/动�
 - 改文案、项目清单：`tools/codex/content.mjs`
 - 改视觉：`tools/codex/ink.mjs`（墨线基元、纸面、边框、印章）、`tools/codex/plates/*`（各图版）
 - 字体：SVG 图片无法加载字体，所以文字由 `tools/codex/glyphs.json` 里的字形轮廓排出；
-  放入 `tools/codex/fonts/`（Noto Serif SC / Instrument Serif / Ma Shan Zheng / JetBrains Mono，OFL）后构建会自动补齐缺失字形
+  放入 `tools/codex/fonts/`（Noto Serif SC / Instrument Serif / Ma Shan Zheng / JetBrains Mono，OFL）并 `npm i fontkit` 后，构建会自动补齐缺失字形；没有字体时构建照常跑，只是不会刷新字形
 - 依赖：Node 22+（Node 20 需 `--experimental-websocket`）、已登录的 `gh`、本机 Chrome/Edge

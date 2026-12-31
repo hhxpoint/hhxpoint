@@ -68,13 +68,20 @@ resetUsage();
 let files = renderAll();
 
 const missing = missingPairs();
+let refreshed = false;
 if (fontsAvailable()) {
-  cache = await extractPairs([...new Set([...usedPairs(), ...missing])]);
-  setCache(cache);
-  resetUsage();
-  files = renderAll();
-} else if (missing.length) {
-  console.warn(`! ${missing.length} glyph pairs missing and no fonts in tools/codex/fonts — plates will have gaps`);
+  try {
+    cache = await extractPairs([...new Set([...usedPairs(), ...missing])]);
+    setCache(cache);
+    resetUsage();
+    files = renderAll();
+    refreshed = true;
+  } catch (err) {
+    console.warn(`! glyph refresh failed (${err.message}) — run "npm i fontkit" to refresh outlines`);
+  }
+}
+if (!refreshed && missing.length) {
+  console.warn(`! ${missing.length} glyph pairs missing — add fonts to tools/codex/fonts and "npm i fontkit" to fill them`);
 }
 
 saveCache(pruneCache(cache, usedPairs()));
