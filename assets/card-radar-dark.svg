@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 414 246" width="414" height="246" fill="none"><defs>
+    <clipPath id="card"><rect width="414" height="246" rx="14"/></clipPath>
+    <clipPath id="cover"><path d="M14 0H400A14 14 0 0 1 414 14V132H0V14A14 14 0 0 1 14 0Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="414" height="246" fill="#0D1119"/>
+    <g clip-path="url(#cover)"><defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1320"/><stop offset="1" stop-color="#12283A"/></linearGradient>
+      <linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6C7BFF" stop-opacity="0"/><stop offset="1" stop-color="#6C7BFF" stop-opacity=".42"/></linearGradient>
+    </defs>
+    <rect width="414" height="132" fill="url(#bg)"/>
+    <path d="M147 66H267M207 6V126" stroke="#2A3E58" stroke-width="1"/>
+    <circle cx="207" cy="66" r="20" stroke="#2A3E58"/><circle cx="207" cy="66" r="40" stroke="#2A3E58"/><circle cx="207" cy="66" r="58" stroke="#2A3E58"/>
+    <g transform="translate(207 66)"><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5s" repeatCount="indefinite"/>
+      <path d="M0 0L58 0A58 58 0 0 0 50.2-29Z" fill="url(#sw)"/>
+      <path d="M0 0H58" stroke="#FFB86B" stroke-opacity=".85" stroke-width="1.2"/>
+    </g></g>
+    <circle cx="243" cy="83.5" r="2.4" fill="#FFB86B"><animate attributeName="opacity" values=".25;1;.25" dur="5s" begin="0.6s" repeatCount="indefinite"/></circle><circle cx="205.6" cy="106" r="2.4" fill="#FFB86B"><animate attributeName="opacity" values=".25;1;.25" dur="5s" begin="1.3s" repeatCount="indefinite"/></circle><circle cx="168.9" cy="88" r="2.4" fill="#FFB86B"><animate attributeName="opacity" values=".25;1;.25" dur="5s" begin="2.1s" repeatCount="indefinite"/></circle><circle cx="174.2" cy="43.1" r="2.4" fill="#FFB86B"><animate attributeName="opacity" values=".25;1;.25" dur="5s" begin="3s" repeatCount="indefinite"/></circle><circle cx="228" cy="29.6" r="2.4" fill="#FFB86B"><animate attributeName="opacity" values=".25;1;.25" dur="5s" begin="4.1s" repeatCount="indefinite"/></circle>
+    <circle cx="207" cy="66" r="2.6" fill="#F2F5F9"/></g>
+    <path d="M0 132H414" stroke="#242B3A"/>
+    <text x="20" y="166" font-family="-apple-system, 'Segoe UI Variable Display', 'Segoe UI', system-ui, 'PingFang SC', 'HarmonyOS Sans SC', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="17" font-weight="600" fill="#F2F5F9">AI 顶会文献库</text>
+    <text x="20" y="190" font-family="-apple-system, 'Segoe UI Variable Display', 'Segoe UI', system-ui, 'PingFang SC', 'HarmonyOS Sans SC', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12.5" fill="#A9B2C3">录用名单、Best / Oral 标签与 PDF 直链，每日更新</text>
+    <rect x="20" y="206" width="53.2" height="22" rx="6" fill="#FFFFFF" fill-opacity="0.035" stroke="#242B3A"/><text x="29" y="220.6" font-family="ui-monospace, 'Cascadia Mono', 'SF Mono', Menlo, Consolas, 'Noto Sans Mono', monospace" font-size="10" fill="#A9B2C3">Python</text><rect x="79.2" y="206" width="59" height="22" rx="6" fill="#FFFFFF" fill-opacity="0.035" stroke="#242B3A"/><text x="88.2" y="220.6" font-family="ui-monospace, 'Cascadia Mono', 'SF Mono', Menlo, Consolas, 'Noto Sans Mono', monospace" font-size="10" fill="#A9B2C3">Actions</text><rect x="144.2" y="206" width="58" height="22" rx="6" fill="#FFFFFF" fill-opacity="0.035" stroke="#242B3A"/><text x="153.2" y="220.6" font-family="ui-monospace, 'Cascadia Mono', 'SF Mono', Menlo, Consolas, 'Noto Sans Mono', monospace" font-size="10" fill="#A9B2C3">每日更新</text>
+    <text x="394" y="220.6" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', 'SF Mono', Menlo, Consolas, 'Noto Sans Mono', monospace" font-size="11" fill="#6B7589">→</text>
+  </g>
+  <rect x=".5" y=".5" width="413" height="245" rx="13.5" stroke="#242B3A"/></svg>

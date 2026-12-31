@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 414 246" width="414" height="246" fill="none"><defs>
+    <clipPath id="card"><rect width="414" height="246" rx="14"/></clipPath>
+    <clipPath id="cover"><path d="M14 0H400A14 14 0 0 1 414 14V132H0V14A14 14 0 0 1 14 0Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="414" height="246" fill="#FFFFFF"/>
+    <g clip-path="url(#cover)"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0C1220"/><stop offset="1" stop-color="#18233A"/></linearGradient></defs>
+    <rect width="414" height="132" fill="url(#bg)"/>
+    <path d="M50 118H370M50 118V14" stroke="#2A3550" stroke-width="1"/>
+    <path d="M64 112L356 24" stroke="#F0578C" stroke-opacity=".16" stroke-width="6" stroke-linecap="round"/>
+    <path d="M64 112L356 24" stroke="#F0578C" stroke-opacity=".85" stroke-width="1.3" stroke-dasharray="3 5"/>
+    <circle r="2.8" fill="#FFB86B">
+        <animate attributeName="cx" values="134.2;231.1;231.1" keyTimes="0;.5;1" dur="7s" begin="0.00s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="22.8;57.8;57.8" keyTimes="0;.5;1" dur="7s" begin="0.00s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.1;.86;1" dur="7s" begin="0.00s" repeatCount="indefinite"/>
+      </circle><circle r="2.1" fill="#F0578C">
+        <animate attributeName="cx" values="172.5;198.2;198.2" keyTimes="0;.5;1" dur="7s" begin="0.28s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="16.6;66.2;66.2" keyTimes="0;.5;1" dur="7s" begin="0.28s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.1;.86;1" dur="7s" begin="0.28s" repeatCount="indefinite"/>
+      </circle><circle r="2.1" fill="#8B6CFF">
+        <animate attributeName="cx" values="326.9;300.8;300.8" keyTimes="0;.5;1" dur="7s" begin="0.56s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="113.5;40.6;40.6" keyTimes="0;.5;1" dur="7s" begin="0.56s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.1;.86;1" dur="7s" begin="0.56s" repeatCount="indefinite"/>
+      </circle><circle r="2.1" fill="#FFB86B">
+        <animate attributeName="cx" values="255;236.6;236.6" keyTimes="0;.5;1" dur="7s" begin="0.84s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="100.1;54.2;54.2" keyTimes="0;.5;1" dur="7s" begin="0.84s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.1;.86;1" dur="7s" begin="0.84s" repeatCount="indefinite"/>
+      </circle><circle r="2.8" fill="#F0578C">
+        <animate attributeName="cx" values="99.5;317.3;317.3" keyTimes="0;.5;1" dur="7s" begin="1.12s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="109;41.1;41.1" keyTimes="0;.5;1" dur="7s" begin="1.12s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.1;.86;1" dur="7s" begin="1.12s" repeatCount="indefinite"/>
+      </circle><circle r="2.1" fill="#8B6CFF">
+        <animate attributeName="cx" values="226.7;223.9;223.9" keyTimes="0;.5;1" dur="7s" begin="1.40s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="32.1;60.4;60.4" keyTimes="0;.5;1" dur="7s" begin="1.40s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.1;.86;1" dur="7s" begin="1.40s" repeatCount="indefinite"/>
+      </circle><circle r="2.1" fill="#FFB86B">
+        <animate attributeName="cx" values="348.4;119.9;119.9" keyTimes="0;.5;1" dur="7s" begin="1.68s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="96.2;99.8;99.8" keyTimes="0;.5;1" dur="7s" begin="1.68s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.1;.86;1" dur="7s" begin="1.68s" repeatCount="indefinite"/>
+      </circle><circle r="2.1" fill="#F0578C">
+        <animate attributeName="cx" values="200.7;87.1;87.1" keyTimes="0;.5;1" dur="7s" begin="1.96s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="20.1;105.6;105.6" keyTimes="0;.5;1" dur="7s" begin="1.96s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.1;.86;1" dur="7s" begin="1.96s" repeatCount="indefinite"/>
+      </circle><circle r="2.8" fill="#8B6CFF">
+        <animate attributeName="cx" values="313.3;257;257" keyTimes="0;.5;1" dur="7s" begin="2.24s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="98.5;52.2;52.2" keyTimes="0;.5;1" dur="7s" begin="2.24s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.1;.86;1" dur="7s" begin="2.24s" repeatCount="indefinite"/>
+      </circle><circle r="2.1" fill="#FFB86B">
+        <animate attributeName="cx" values="237.6;263.3;263.3" keyTimes="0;.5;1" dur="7s" begin="2.52s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="83.6;55;55" keyTimes="0;.5;1" dur="7s" begin="2.52s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.1;.86;1" dur="7s" begin="2.52s" repeatCount="indefinite"/>
+      </circle><circle r="2.1" fill="#F0578C">
+        <animate attributeName="cx" values="363;108.1;108.1" keyTimes="0;.5;1" dur="7s" begin="2.80s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="59;94.4;94.4" keyTimes="0;.5;1" dur="7s" begin="2.80s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.1;.86;1" dur="7s" begin="2.80s" repeatCount="indefinite"/>
+      </circle><circle r="2.1" fill="#8B6CFF">
+        <animate attributeName="cx" values="194.7;278.6;278.6" keyTimes="0;.5;1" dur="7s" begin="3.08s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="26.7;48.6;48.6" keyTimes="0;.5;1" dur="7s" begin="3.08s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.1;.86;1" dur="7s" begin="3.08s" repeatCount="indefinite"/>
+      </circle><circle r="2.8" fill="#FFB86B">
+        <animate attributeName="cx" values="305.4;138;138" keyTimes="0;.5;1" dur="7s" begin="3.36s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="52.9;86.5;86.5" keyTimes="0;.5;1" dur="7s" begin="3.36s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.1;.86;1" dur="7s" begin="3.36s" repeatCount="indefinite"/>
+      </circle><circle r="2.1" fill="#F0578C">
+        <animate attributeName="cx" values="61.9;165.6;165.6" keyTimes="0;.5;1" dur="7s" begin="3.64s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="41.8;86.7;86.7" keyTimes="0;.5;1" dur="7s" begin="3.64s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.1;.86;1" dur="7s" begin="3.64s" repeatCount="indefinite"/>
+      </circle><circle r="2.1" fill="#8B6CFF">
+        <animate attributeName="cx" values="352.3;305;305" keyTimes="0;.5;1" dur="7s" begin="3.92s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="33.3;40.5;40.5" keyTimes="0;.5;1" dur="7s" begin="3.92s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.1;.86;1" dur="7s" begin="3.92s" repeatCount="indefinite"/>
+      </circle><circle r="2.1" fill="#FFB86B">
+        <animate attributeName="cx" values="160.4;112.6;112.6" keyTimes="0;.5;1" dur="7s" begin="4.20s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="45.4;104.1;104.1" keyTimes="0;.5;1" dur="7s" begin="4.20s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.1;.86;1" dur="7s" begin="4.20s" repeatCount="indefinite"/>
+      </circle><circle r="2.8" fill="#F0578C">
+        <animate attributeName="cx" values="87.9;288.9;288.9" keyTimes="0;.5;1" dur="7s" begin="4.48s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="106.2;43.3;43.3" keyTimes="0;.5;1" dur="7s" begin="4.48s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.1;.86;1" dur="7s" begin="4.48s" repeatCount="indefinite"/>
+      </circle><circle r="2.1" fill="#8B6CFF">
+        <animate attributeName="cx" values="276.1;112;112" keyTimes="0;.5;1" dur="7s" begin="4.76s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="44.7;97.7;97.7" keyTimes="0;.5;1" dur="7s" begin="4.76s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.1;.86;1" dur="7s" begin="4.76s" repeatCount="indefinite"/>
+      </circle><circle r="2.1" fill="#FFB86B">
+        <animate attributeName="cx" values="92.4;235.9;235.9" keyTimes="0;.5;1" dur="7s" begin="5.04s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="38.4;63;63" keyTimes="0;.5;1" dur="7s" begin="5.04s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.1;.86;1" dur="7s" begin="5.04s" repeatCount="indefinite"/>
+      </circle><circle r="2.1" fill="#F0578C">
+        <animate attributeName="cx" values="208.1;139.1;139.1" keyTimes="0;.5;1" dur="7s" begin="5.32s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="35;92.1;92.1" keyTimes="0;.5;1" dur="7s" begin="5.32s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.1;.86;1" dur="7s" begin="5.32s" repeatCount="indefinite"/>
+      </circle><circle r="2.8" fill="#8B6CFF">
+        <animate attributeName="cx" values="329.4;259.1;259.1" keyTimes="0;.5;1" dur="7s" begin="5.60s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="95.7;57.9;57.9" keyTimes="0;.5;1" dur="7s" begin="5.60s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.1;.86;1" dur="7s" begin="5.60s" repeatCount="indefinite"/>
+      </circle><circle r="2.1" fill="#FFB86B">
+        <animate attributeName="cx" values="180.5;113.8;113.8" keyTimes="0;.5;1" dur="7s" begin="5.88s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="29.3;97.6;97.6" keyTimes="0;.5;1" dur="7s" begin="5.88s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.1;.86;1" dur="7s" begin="5.88s" repeatCount="indefinite"/>
+      </circle><circle r="2.1" fill="#F0578C">
+        <animate attributeName="cx" values="258;189.9;189.9" keyTimes="0;.5;1" dur="7s" begin="6.16s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="112.8;77.5;77.5" keyTimes="0;.5;1" dur="7s" begin="6.16s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.1;.86;1" dur="7s" begin="6.16s" repeatCount="indefinite"/>
+      </circle><circle r="2.1" fill="#8B6CFF">
+        <animate attributeName="cx" values="189.4;99.9;99.9" keyTimes="0;.5;1" dur="7s" begin="6.44s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="18.6;105.7;105.7" keyTimes="0;.5;1" dur="7s" begin="6.44s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.1;.86;1" dur="7s" begin="6.44s" repeatCount="indefinite"/>
+      </circle></g>
+    <path d="M0 132H414" stroke="#E1DED8"/>
+    <text x="20" y="180" font-family="-apple-system, 'Segoe UI Variable Display', 'Segoe UI', system-ui, 'PingFang SC', 'HarmonyOS Sans SC', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="26" font-weight="600" fill="#12151C">solved-jepa</text>
+    
+    <rect x="20" y="200" width="80.7" height="30" rx="8" fill="#0B0F18" fill-opacity="0.03" stroke="#E1DED8"/><text x="34" y="220.4" font-family="ui-monospace, 'Cascadia Mono', 'SF Mono', Menlo, Consolas, 'Noto Sans Mono', monospace" font-size="15" fill="#4A5364">Python</text><rect x="108.7" y="200" width="88" height="30" rx="8" fill="#0B0F18" fill-opacity="0.03" stroke="#E1DED8"/><text x="122.7" y="220.4" font-family="ui-monospace, 'Cascadia Mono', 'SF Mono', Menlo, Consolas, 'Noto Sans Mono', monospace" font-size="15" fill="#4A5364">论文追踪</text><rect x="204.7" y="200" width="58" height="30" rx="8" fill="#0B0F18" fill-opacity="0.03" stroke="#E1DED8"/><text x="218.7" y="220.4" font-family="ui-monospace, 'Cascadia Mono', 'SF Mono', Menlo, Consolas, 'Noto Sans Mono', monospace" font-size="15" fill="#4A5364">复现</text>
+    <text x="394" y="220.4" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', 'SF Mono', Menlo, Consolas, 'Noto Sans Mono', monospace" font-size="16" fill="#878F9F">→</text>
+  </g>
+  <rect x=".5" y=".5" width="413" height="245" rx="13.5" stroke="#E1DED8"/></svg>
